@@ -29,11 +29,15 @@
         private void InitializeComponent()
         {
             panel1 = new Panel();
+            AnadirAlumnoButton = new Button();
+            pictureBox1 = new PictureBox();
             panel2 = new Panel();
             dgvUsuarios = new DataGridView();
             label2 = new Label();
             label1 = new Label();
+            EliminarUsuarioButton = new Button();
             panel1.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             panel2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dgvUsuarios).BeginInit();
             SuspendLayout();
@@ -41,15 +45,40 @@
             // panel1
             // 
             panel1.BackColor = Color.FromArgb(240, 243, 249);
+            panel1.Controls.Add(EliminarUsuarioButton);
+            panel1.Controls.Add(AnadirAlumnoButton);
+            panel1.Controls.Add(pictureBox1);
             panel1.Controls.Add(panel2);
             panel1.Controls.Add(label2);
             panel1.Controls.Add(label1);
             panel1.Dock = DockStyle.Fill;
             panel1.Location = new Point(0, 0);
             panel1.Name = "panel1";
-            panel1.Size = new Size(1423, 877);
+            panel1.Size = new Size(1786, 1191);
             panel1.TabIndex = 0;
             panel1.Paint += panel1_Paint;
+            // 
+            // AnadirAlumnoButton
+            // 
+            AnadirAlumnoButton.Location = new Point(1337, 91);
+            AnadirAlumnoButton.Name = "AnadirAlumnoButton";
+            AnadirAlumnoButton.Size = new Size(111, 23);
+            AnadirAlumnoButton.TabIndex = 4;
+            AnadirAlumnoButton.Text = "Añadir Usuario";
+            AnadirAlumnoButton.UseVisualStyleBackColor = true;
+            AnadirAlumnoButton.Click += AnadirAlumnoButton_Click;
+            // 
+            // pictureBox1
+            // 
+            pictureBox1.Image = Properties.Resources.alumnes;
+            pictureBox1.InitialImage = Properties.Resources.alumnes;
+            pictureBox1.Location = new Point(1454, 91);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(57, 55);
+            pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
+            pictureBox1.TabIndex = 3;
+            pictureBox1.TabStop = false;
+            pictureBox1.Click += pictureBox1_Click;
             // 
             // panel2
             // 
@@ -65,7 +94,6 @@
             dgvUsuarios.AllowUserToDeleteRows = false;
             dgvUsuarios.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dgvUsuarios.BackgroundColor = Color.White;
-            dgvUsuarios.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dgvUsuarios.Dock = DockStyle.Fill;
             dgvUsuarios.Location = new Point(0, 0);
             dgvUsuarios.MultiSelect = false;
@@ -75,7 +103,6 @@
             dgvUsuarios.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
             dgvUsuarios.Size = new Size(1477, 793);
             dgvUsuarios.TabIndex = 0;
-            dgvUsuarios.CellContentClick += dgvUsuarios_CellContentClick_1;
             // 
             // label2
             // 
@@ -98,15 +125,26 @@
             label1.Text = "Usuarios";
             label1.Click += label1_Click_1;
             // 
+            // EliminarUsuarioButton
+            // 
+            EliminarUsuarioButton.Location = new Point(1337, 120);
+            EliminarUsuarioButton.Name = "EliminarUsuarioButton";
+            EliminarUsuarioButton.Size = new Size(111, 23);
+            EliminarUsuarioButton.TabIndex = 5;
+            EliminarUsuarioButton.Text = "Eliminar Usuarios";
+            EliminarUsuarioButton.UseVisualStyleBackColor = true;
+            EliminarUsuarioButton.Click += EliminarUsuarioButton_Click;
+            // 
             // UcUsuarios
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             Controls.Add(panel1);
             Name = "UcUsuarios";
-            Size = new Size(1423, 877);
+            Size = new Size(1786, 1191);
             panel1.ResumeLayout(false);
             panel1.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             panel2.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)dgvUsuarios).EndInit();
             ResumeLayout(false);
@@ -119,5 +157,8 @@
         private Panel panel2;
         private DataGridView dgvUsuarios;
         private Label label2;
+        private PictureBox pictureBox1;
+        private Button AnadirAlumnoButton;
+        private Button EliminarUsuarioButton;
     }
 }
