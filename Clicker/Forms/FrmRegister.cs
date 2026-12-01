@@ -19,5 +19,10 @@ namespace Clicker
         {
 
         }
+
+        private void Nom_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
