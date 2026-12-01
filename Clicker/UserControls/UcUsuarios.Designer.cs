@@ -47,7 +47,7 @@
             panel1.Dock = DockStyle.Fill;
             panel1.Location = new Point(0, 0);
             panel1.Name = "panel1";
-            panel1.Size = new Size(1423, 643);
+            panel1.Size = new Size(1423, 877);
             panel1.TabIndex = 0;
             panel1.Paint += panel1_Paint;
             // 
@@ -56,7 +56,7 @@
             panel2.Controls.Add(dgvUsuarios);
             panel2.Location = new Point(34, 155);
             panel2.Name = "panel2";
-            panel2.Size = new Size(691, 460);
+            panel2.Size = new Size(1477, 793);
             panel2.TabIndex = 2;
             // 
             // dgvUsuarios
@@ -73,7 +73,7 @@
             dgvUsuarios.ReadOnly = true;
             dgvUsuarios.RowHeadersVisible = false;
             dgvUsuarios.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dgvUsuarios.Size = new Size(691, 460);
+            dgvUsuarios.Size = new Size(1477, 793);
             dgvUsuarios.TabIndex = 0;
             dgvUsuarios.CellContentClick += dgvUsuarios_CellContentClick_1;
             // 
@@ -104,7 +104,7 @@
             AutoScaleMode = AutoScaleMode.Font;
             Controls.Add(panel1);
             Name = "UcUsuarios";
-            Size = new Size(1423, 643);
+            Size = new Size(1423, 877);
             panel1.ResumeLayout(false);
             panel1.PerformLayout();
             panel2.ResumeLayout(false);
