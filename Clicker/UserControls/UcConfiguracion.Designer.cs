@@ -45,6 +45,8 @@
             contra = new Label();
             Nom = new Label();
             tarjetaDashboard1 = new Clicker.Controles.TarjetaDashboard();
+            RepeatContraNueva = new TextBox();
+            ContraNueva = new TextBox();
             CambiarContra = new Button();
             repitecontra = new Label();
             NovaContraseña = new Label();
@@ -54,8 +56,6 @@
             label2 = new Label();
             descCambiContra = new Label();
             cambiContra = new Label();
-            ContraNueva = new TextBox();
-            RepeatContraNueva = new TextBox();
             PanelDatos.SuspendLayout();
             tarjetaDashboard1.SuspendLayout();
             SuspendLayout();
@@ -147,41 +147,41 @@
             // rolUsuari
             // 
             rolUsuari.AutoSize = true;
-            rolUsuari.Font = new Font("Comfortaa", 8.249999F);
-            rolUsuari.ForeColor = Color.FromArgb(152, 162, 179);
+            rolUsuari.Font = new Font("Comfortaa", 14.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            rolUsuari.ForeColor = Color.Navy;
             rolUsuari.Location = new Point(91, 296);
             rolUsuari.Name = "rolUsuari";
-            rolUsuari.Size = new Size(0, 18);
+            rolUsuari.Size = new Size(0, 30);
             rolUsuari.TabIndex = 17;
             // 
             // idUsuari
             // 
             idUsuari.AutoSize = true;
-            idUsuari.Font = new Font("Comfortaa", 8.249999F);
-            idUsuari.ForeColor = Color.FromArgb(152, 162, 179);
+            idUsuari.Font = new Font("Comfortaa", 14.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            idUsuari.ForeColor = Color.Navy;
             idUsuari.Location = new Point(824, 296);
             idUsuari.Name = "idUsuari";
-            idUsuari.Size = new Size(0, 18);
+            idUsuari.Size = new Size(0, 30);
             idUsuari.TabIndex = 16;
             // 
             // contraUsuari
             // 
             contraUsuari.AutoSize = true;
-            contraUsuari.Font = new Font("Comfortaa", 8.249999F);
-            contraUsuari.ForeColor = Color.FromArgb(152, 162, 179);
+            contraUsuari.Font = new Font("Comfortaa", 14.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            contraUsuari.ForeColor = Color.Navy;
             contraUsuari.Location = new Point(824, 147);
             contraUsuari.Name = "contraUsuari";
-            contraUsuari.Size = new Size(0, 18);
+            contraUsuari.Size = new Size(0, 30);
             contraUsuari.TabIndex = 15;
             // 
             // nomUsuari
             // 
             nomUsuari.AutoSize = true;
-            nomUsuari.Font = new Font("Comfortaa", 8.249999F);
-            nomUsuari.ForeColor = Color.FromArgb(152, 162, 179);
+            nomUsuari.Font = new Font("Comfortaa", 14.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            nomUsuari.ForeColor = Color.Navy;
             nomUsuari.Location = new Point(91, 147);
             nomUsuari.Name = "nomUsuari";
-            nomUsuari.Size = new Size(0, 18);
+            nomUsuari.Size = new Size(0, 30);
             nomUsuari.TabIndex = 14;
             // 
             // id
@@ -248,6 +248,20 @@
             tarjetaDashboard1.Size = new Size(1122, 271);
             tarjetaDashboard1.TabIndex = 4;
             // 
+            // RepeatContraNueva
+            // 
+            RepeatContraNueva.Location = new Point(863, 137);
+            RepeatContraNueva.Name = "RepeatContraNueva";
+            RepeatContraNueva.Size = new Size(189, 23);
+            RepeatContraNueva.TabIndex = 19;
+            // 
+            // ContraNueva
+            // 
+            ContraNueva.Location = new Point(454, 137);
+            ContraNueva.Name = "ContraNueva";
+            ContraNueva.Size = new Size(189, 23);
+            ContraNueva.TabIndex = 18;
+            // 
             // CambiarContra
             // 
             CambiarContra.BackColor = Color.FromArgb(6, 23, 68);
@@ -259,6 +273,7 @@
             CambiarContra.TabIndex = 17;
             CambiarContra.Text = "Cambiar Contraseña";
             CambiarContra.UseVisualStyleBackColor = false;
+            CambiarContra.Click += CambiarContra_Click;
             // 
             // repitecontra
             // 
@@ -345,20 +360,6 @@
             cambiContra.TabIndex = 7;
             cambiContra.Text = "cambio de contraseña ";
             // 
-            // ContraNueva
-            // 
-            ContraNueva.Location = new Point(454, 137);
-            ContraNueva.Name = "ContraNueva";
-            ContraNueva.Size = new Size(189, 23);
-            ContraNueva.TabIndex = 18;
-            // 
-            // RepeatContraNueva
-            // 
-            RepeatContraNueva.Location = new Point(863, 137);
-            RepeatContraNueva.Name = "RepeatContraNueva";
-            RepeatContraNueva.Size = new Size(189, 23);
-            RepeatContraNueva.TabIndex = 19;
-            // 
             // UcConfiguracion
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -369,6 +370,7 @@
             Controls.Add(titol);
             Name = "UcConfiguracion";
             Size = new Size(2258, 1268);
+            Load += UcConfiguracion_Load;
             PanelDatos.ResumeLayout(false);
             PanelDatos.PerformLayout();
             tarjetaDashboard1.ResumeLayout(false);
