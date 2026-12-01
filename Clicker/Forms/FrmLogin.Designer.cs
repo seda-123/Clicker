@@ -34,8 +34,8 @@
             missatge_registrat = new Label();
             contra = new Label();
             Nom = new Label();
-            textBox2 = new TextBox();
-            textBox1 = new TextBox();
+            txtContrasenya = new TextBox();
+            txtUsuari = new TextBox();
             titol = new Label();
             logo = new Label();
             panel1.SuspendLayout();
@@ -49,8 +49,8 @@
             panel1.Controls.Add(missatge_registrat);
             panel1.Controls.Add(contra);
             panel1.Controls.Add(Nom);
-            panel1.Controls.Add(textBox2);
-            panel1.Controls.Add(textBox1);
+            panel1.Controls.Add(txtContrasenya);
+            panel1.Controls.Add(txtUsuari);
             panel1.Controls.Add(titol);
             panel1.Controls.Add(logo);
             panel1.Location = new Point(12, 12);
@@ -67,7 +67,7 @@
             inici_sessio.Name = "inici_sessio";
             inici_sessio.Size = new Size(110, 37);
             inici_sessio.TabIndex = 8;
-            inici_sessio.Text = "Iniciar sessió";
+            inici_sessio.Text = "Iniciar sessión";
             inici_sessio.UseVisualStyleBackColor = false;
             inici_sessio.Click += inici_sessio_Click;
             // 
@@ -78,10 +78,10 @@
             registrat.LinkColor = Color.MidnightBlue;
             registrat.Location = new Point(274, 309);
             registrat.Name = "registrat";
-            registrat.Size = new Size(91, 26);
+            registrat.Size = new Size(100, 26);
             registrat.TabIndex = 7;
             registrat.TabStop = true;
-            registrat.Text = "Registra't!";
+            registrat.Text = "Registrate!";
             registrat.LinkClicked += registrat_LinkClicked;
             // 
             // missatge_registrat
@@ -91,9 +91,9 @@
             missatge_registrat.ForeColor = Color.MidnightBlue;
             missatge_registrat.Location = new Point(37, 309);
             missatge_registrat.Name = "missatge_registrat";
-            missatge_registrat.Size = new Size(249, 26);
+            missatge_registrat.Size = new Size(239, 26);
             missatge_registrat.TabIndex = 6;
-            missatge_registrat.Text = "Encara no tens un compte? ";
+            missatge_registrat.Text = "aún no tienes una cuenta?";
             // 
             // contra
             // 
@@ -102,47 +102,47 @@
             contra.ForeColor = Color.MidnightBlue;
             contra.Location = new Point(48, 167);
             contra.Name = "contra";
-            contra.Size = new Size(153, 34);
+            contra.Size = new Size(141, 34);
             contra.TabIndex = 5;
-            contra.Text = "Contrasenya";
+            contra.Text = "Contraseña";
             // 
             // Nom
             // 
             Nom.AutoSize = true;
             Nom.Font = new Font("Comfortaa", 15.7499981F, FontStyle.Regular, GraphicsUnit.Point, 0);
             Nom.ForeColor = Color.MidnightBlue;
-            Nom.Location = new Point(135, 118);
+            Nom.Location = new Point(86, 118);
             Nom.Name = "Nom";
-            Nom.Size = new Size(66, 34);
+            Nom.Size = new Size(103, 34);
             Nom.TabIndex = 4;
-            Nom.Text = "Nom";
+            Nom.Text = "Nombre";
             // 
-            // textBox2
+            // txtContrasenya
             // 
-            textBox2.Location = new Point(207, 178);
-            textBox2.Name = "textBox2";
-            textBox2.PasswordChar = '·';
-            textBox2.Size = new Size(158, 23);
-            textBox2.TabIndex = 3;
+            txtContrasenya.Location = new Point(207, 178);
+            txtContrasenya.Name = "txtContrasenya";
+            txtContrasenya.PasswordChar = '·';
+            txtContrasenya.Size = new Size(158, 23);
+            txtContrasenya.TabIndex = 3;
             // 
-            // textBox1
+            // txtUsuari
             // 
-            textBox1.Location = new Point(207, 129);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(158, 23);
-            textBox1.TabIndex = 2;
+            txtUsuari.Location = new Point(207, 129);
+            txtUsuari.Name = "txtUsuari";
+            txtUsuari.Size = new Size(158, 23);
+            txtUsuari.TabIndex = 2;
             // 
             // titol
             // 
             titol.AutoSize = true;
             titol.BackColor = Color.White;
-            titol.Font = new Font("Comfortaa", 26.2499962F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            titol.Font = new Font("Comfortaa", 23.9999962F, FontStyle.Regular, GraphicsUnit.Point, 0);
             titol.ForeColor = Color.MidnightBlue;
-            titol.Location = new Point(109, 36);
+            titol.Location = new Point(94, 36);
             titol.Name = "titol";
-            titol.Size = new Size(278, 57);
+            titol.Size = new Size(297, 52);
             titol.TabIndex = 1;
-            titol.Text = "Inici de sessió";
+            titol.Text = "Inicio de sessión";
             // 
             // logo
             // 
@@ -177,8 +177,8 @@
         private Label logo;
         private Label titol;
         private Label Nom;
-        private TextBox textBox2;
-        private TextBox textBox1;
+        private TextBox txtContrasenya;
+        private TextBox txtUsuari;
         private LinkLabel registrat;
         private Label missatge_registrat;
         private Label contra;

@@ -63,11 +63,11 @@
             label1.AutoSize = true;
             label1.Font = new Font("Comfortaa", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label1.ForeColor = Color.MidnightBlue;
-            label1.Location = new Point(28, 225);
+            label1.Location = new Point(33, 225);
             label1.Name = "label1";
-            label1.Size = new Size(173, 21);
+            label1.Size = new Size(151, 21);
             label1.TabIndex = 10;
-            label1.Text = "Repeteix la contrasenya";
+            label1.Text = "Repite la contraseña";
             // 
             // textBox3
             // 
@@ -86,7 +86,7 @@
             inici_sessio.Name = "inici_sessio";
             inici_sessio.Size = new Size(110, 37);
             inici_sessio.TabIndex = 8;
-            inici_sessio.Text = "Registra't!";
+            inici_sessio.Text = "Registrate!";
             inici_sessio.UseVisualStyleBackColor = false;
             // 
             // contra
@@ -96,20 +96,21 @@
             contra.ForeColor = Color.MidnightBlue;
             contra.Location = new Point(48, 167);
             contra.Name = "contra";
-            contra.Size = new Size(153, 34);
+            contra.Size = new Size(141, 34);
             contra.TabIndex = 5;
-            contra.Text = "Contrasenya";
+            contra.Text = "Contraseña";
             // 
             // Nom
             // 
             Nom.AutoSize = true;
             Nom.Font = new Font("Comfortaa", 15.7499981F, FontStyle.Regular, GraphicsUnit.Point, 0);
             Nom.ForeColor = Color.MidnightBlue;
-            Nom.Location = new Point(135, 118);
+            Nom.Location = new Point(81, 117);
             Nom.Name = "Nom";
-            Nom.Size = new Size(66, 34);
+            Nom.Size = new Size(103, 34);
             Nom.TabIndex = 4;
-            Nom.Text = "Nom";
+            Nom.Text = "Nombre";
+            Nom.Click += Nom_Click;
             // 
             // textBox2
             // 
@@ -134,9 +135,9 @@
             titol.ForeColor = Color.MidnightBlue;
             titol.Location = new Point(201, 36);
             titol.Name = "titol";
-            titol.Size = new Size(170, 57);
+            titol.Size = new Size(173, 57);
             titol.TabIndex = 1;
-            titol.Text = "Registre";
+            titol.Text = "Registro";
             // 
             // logo
             // 

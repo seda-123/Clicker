@@ -41,7 +41,7 @@ namespace Clicker.UserControls
         {
             try
             {
-          
+
                 List<Usuario> usuarios = await usuarioService.ObtenerUsuariosAsync();
 
                 List<Usuario> jugadores = usuarios
@@ -124,6 +124,11 @@ namespace Clicker.UserControls
         }
 
         private void lblMonedas_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void pictureBox1_Click(object sender, EventArgs e)
         {
 
         }
