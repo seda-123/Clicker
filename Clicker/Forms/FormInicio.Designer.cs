@@ -34,7 +34,6 @@
             PanelUsuari = new Panel();
             Linea = new Label();
             configuracion = new Button();
-            Historial_partidas = new Button();
             Farmer_Clicker = new Button();
             jugadores = new Button();
             usuarios = new Button();
@@ -67,13 +66,13 @@
             PanelLateral.Name = "PanelLateral";
             PanelLateral.Size = new Size(203, 916);
             PanelLateral.TabIndex = 1;
+            PanelLateral.Paint += PanelLateral_Paint;
             // 
             // Botons
             // 
             Botons.Controls.Add(PanelUsuari);
             Botons.Controls.Add(Linea);
             Botons.Controls.Add(configuracion);
-            Botons.Controls.Add(Historial_partidas);
             Botons.Controls.Add(Farmer_Clicker);
             Botons.Controls.Add(jugadores);
             Botons.Controls.Add(usuarios);
@@ -108,7 +107,7 @@
             configuracion.FlatStyle = FlatStyle.Flat;
             configuracion.Font = new Font("Comfortaa", 11.2499981F, FontStyle.Bold, GraphicsUnit.Point, 0);
             configuracion.ForeColor = Color.FromArgb(190, 205, 230);
-            configuracion.Location = new Point(3, 535);
+            configuracion.Location = new Point(3, 489);
             configuracion.Name = "configuracion";
             configuracion.Size = new Size(167, 36);
             configuracion.TabIndex = 6;
@@ -116,23 +115,6 @@
             configuracion.TextAlign = ContentAlignment.MiddleLeft;
             configuracion.UseVisualStyleBackColor = true;
             configuracion.Click += configuracion_Click;
-            // 
-            // Historial_partidas
-            // 
-            Historial_partidas.Cursor = Cursors.Hand;
-            Historial_partidas.FlatAppearance.BorderSize = 0;
-            Historial_partidas.FlatAppearance.MouseOverBackColor = Color.FromArgb(15, 43, 100);
-            Historial_partidas.FlatStyle = FlatStyle.Flat;
-            Historial_partidas.Font = new Font("Comfortaa", 11.9999981F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            Historial_partidas.ForeColor = Color.FromArgb(190, 205, 230);
-            Historial_partidas.Location = new Point(4, 418);
-            Historial_partidas.Name = "Historial_partidas";
-            Historial_partidas.Size = new Size(167, 60);
-            Historial_partidas.TabIndex = 4;
-            Historial_partidas.Text = "◷ Historial de partidas";
-            Historial_partidas.TextAlign = ContentAlignment.MiddleLeft;
-            Historial_partidas.UseVisualStyleBackColor = true;
-            Historial_partidas.Click += Historial_partidas_Click;
             // 
             // Farmer_Clicker
             // 
@@ -142,7 +124,7 @@
             Farmer_Clicker.FlatStyle = FlatStyle.Flat;
             Farmer_Clicker.Font = new Font("Comfortaa", 11.9999981F, FontStyle.Bold, GraphicsUnit.Point, 0);
             Farmer_Clicker.ForeColor = Color.FromArgb(190, 205, 230);
-            Farmer_Clicker.Location = new Point(3, 347);
+            Farmer_Clicker.Location = new Point(3, 393);
             Farmer_Clicker.Name = "Farmer_Clicker";
             Farmer_Clicker.Size = new Size(167, 36);
             Farmer_Clicker.TabIndex = 3;
@@ -159,7 +141,7 @@
             jugadores.FlatStyle = FlatStyle.Flat;
             jugadores.Font = new Font("Comfortaa", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             jugadores.ForeColor = Color.FromArgb(190, 205, 230);
-            jugadores.Location = new Point(4, 262);
+            jugadores.Location = new Point(4, 295);
             jugadores.Name = "jugadores";
             jugadores.Size = new Size(167, 36);
             jugadores.TabIndex = 2;
@@ -176,7 +158,7 @@
             usuarios.FlatStyle = FlatStyle.Flat;
             usuarios.Font = new Font("Comfortaa", 15.7499981F, FontStyle.Bold, GraphicsUnit.Point, 0);
             usuarios.ForeColor = Color.FromArgb(190, 205, 230);
-            usuarios.Location = new Point(4, 181);
+            usuarios.Location = new Point(4, 208);
             usuarios.Name = "usuarios";
             usuarios.Size = new Size(167, 36);
             usuarios.TabIndex = 1;
@@ -194,7 +176,7 @@
             inicio.FlatStyle = FlatStyle.Flat;
             inicio.Font = new Font("Comfortaa", 15.7499981F, FontStyle.Bold, GraphicsUnit.Point, 0);
             inicio.ForeColor = Color.FromArgb(190, 205, 230);
-            inicio.Location = new Point(3, 98);
+            inicio.Location = new Point(3, 132);
             inicio.Name = "inicio";
             inicio.Size = new Size(167, 36);
             inicio.TabIndex = 0;
@@ -274,7 +256,6 @@
         private Panel PanelUsuari;
         private Label Linea;
         private Button configuracion;
-        private Button Historial_partidas;
         private Button Farmer_Clicker;
         private Button jugadores;
         private Button usuarios;
