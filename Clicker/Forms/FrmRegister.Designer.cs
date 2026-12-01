@@ -29,13 +29,13 @@
         private void InitializeComponent()
         {
             panel1 = new Panel();
-            label1 = new Label();
-            textBox3 = new TextBox();
+            RepiteContra = new Label();
+            textBoxNOM = new TextBox();
+            textBoxContra = new TextBox();
+            textBoxRepiteContra = new TextBox();
             inici_sessio = new Button();
             contra = new Label();
             Nom = new Label();
-            textBox2 = new TextBox();
-            textBox1 = new TextBox();
             titol = new Label();
             logo = new Label();
             panel1.SuspendLayout();
@@ -44,13 +44,13 @@
             // panel1
             // 
             panel1.BackColor = Color.White;
-            panel1.Controls.Add(label1);
-            panel1.Controls.Add(textBox3);
+            panel1.Controls.Add(RepiteContra);
+            panel1.Controls.Add(textBoxNOM);
+            panel1.Controls.Add(textBoxContra);
+            panel1.Controls.Add(textBoxRepiteContra);
             panel1.Controls.Add(inici_sessio);
             panel1.Controls.Add(contra);
             panel1.Controls.Add(Nom);
-            panel1.Controls.Add(textBox2);
-            panel1.Controls.Add(textBox1);
             panel1.Controls.Add(titol);
             panel1.Controls.Add(logo);
             panel1.Location = new Point(12, 12);
@@ -58,24 +58,40 @@
             panel1.Size = new Size(390, 452);
             panel1.TabIndex = 1;
             // 
-            // label1
+            // RepiteContra
             // 
-            label1.AutoSize = true;
-            label1.Font = new Font("Comfortaa", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label1.ForeColor = Color.MidnightBlue;
-            label1.Location = new Point(33, 225);
-            label1.Name = "label1";
-            label1.Size = new Size(151, 21);
-            label1.TabIndex = 10;
-            label1.Text = "Repite la contraseña";
+            RepiteContra.AutoSize = true;
+            RepiteContra.Font = new Font("Comfortaa", 11.9999981F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            RepiteContra.ForeColor = Color.MidnightBlue;
+            RepiteContra.Location = new Point(15, 223);
+            RepiteContra.Name = "RepiteContra";
+            RepiteContra.Size = new Size(186, 26);
+            RepiteContra.TabIndex = 12;
+            RepiteContra.Text = "Repite la contraseña";
             // 
-            // textBox3
+            // textBoxNOM
             // 
-            textBox3.Location = new Point(207, 223);
-            textBox3.Name = "textBox3";
-            textBox3.PasswordChar = '·';
-            textBox3.Size = new Size(158, 23);
-            textBox3.TabIndex = 9;
+            textBoxNOM.Location = new Point(207, 129);
+            textBoxNOM.Name = "textBoxNOM";
+            textBoxNOM.PasswordChar = '·';
+            textBoxNOM.Size = new Size(158, 23);
+            textBoxNOM.TabIndex = 11;
+            // 
+            // textBoxContra
+            // 
+            textBoxContra.Location = new Point(207, 178);
+            textBoxContra.Name = "textBoxContra";
+            textBoxContra.PasswordChar = '·';
+            textBoxContra.Size = new Size(158, 23);
+            textBoxContra.TabIndex = 10;
+            // 
+            // textBoxRepiteContra
+            // 
+            textBoxRepiteContra.Location = new Point(207, 223);
+            textBoxRepiteContra.Name = "textBoxRepiteContra";
+            textBoxRepiteContra.PasswordChar = '·';
+            textBoxRepiteContra.Size = new Size(158, 23);
+            textBoxRepiteContra.TabIndex = 9;
             // 
             // inici_sessio
             // 
@@ -88,6 +104,7 @@
             inici_sessio.TabIndex = 8;
             inici_sessio.Text = "Registrate!";
             inici_sessio.UseVisualStyleBackColor = false;
+            inici_sessio.Click += inici_sessio_Click;
             // 
             // contra
             // 
@@ -111,21 +128,6 @@
             Nom.TabIndex = 4;
             Nom.Text = "Nombre";
             Nom.Click += Nom_Click;
-            // 
-            // textBox2
-            // 
-            textBox2.Location = new Point(207, 178);
-            textBox2.Name = "textBox2";
-            textBox2.PasswordChar = '·';
-            textBox2.Size = new Size(158, 23);
-            textBox2.TabIndex = 3;
-            // 
-            // textBox1
-            // 
-            textBox1.Location = new Point(207, 129);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(158, 23);
-            textBox1.TabIndex = 2;
             // 
             // titol
             // 
@@ -175,7 +177,9 @@
         private TextBox textBox1;
         private Label titol;
         private Label logo;
-        private Label label1;
-        private TextBox textBox3;
+        private Label RepiteContra;
+        private TextBox textBoxRepiteContra;
+        private TextBox textBoxNOM;
+        private TextBox textBoxContra;
     }
 }

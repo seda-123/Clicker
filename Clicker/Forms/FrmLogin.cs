@@ -49,6 +49,15 @@ namespace Clicker
                 if (response.IsSuccessStatusCode)
                 {
                     var adminUser = await response.Content.ReadFromJsonAsync<LoginResponseDto>();
+
+                    if (adminUser != null)
+                    {
+                        SesionActual.IdUser = adminUser.id_user;
+                        SesionActual.UserName = adminUser.user_name;
+                        SesionActual.Rol = adminUser.rol;
+                        SesionActual.Password = contrasenya;
+                    }
+
                     FormInicio inici = new FormInicio();
                     inici.FormClosed += (s, args) => Application.Exit();
                     inici.Show();

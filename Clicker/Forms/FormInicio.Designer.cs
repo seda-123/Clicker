@@ -122,7 +122,7 @@
             Farmer_Clicker.FlatAppearance.BorderSize = 0;
             Farmer_Clicker.FlatAppearance.MouseOverBackColor = Color.FromArgb(15, 43, 100);
             Farmer_Clicker.FlatStyle = FlatStyle.Flat;
-            Farmer_Clicker.Font = new Font("Comfortaa", 11.9999981F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            Farmer_Clicker.Font = new Font("Comfortaa", 11.2499981F, FontStyle.Bold, GraphicsUnit.Point, 0);
             Farmer_Clicker.ForeColor = Color.FromArgb(190, 205, 230);
             Farmer_Clicker.Location = new Point(3, 393);
             Farmer_Clicker.Name = "Farmer_Clicker";
@@ -139,7 +139,7 @@
             jugadores.FlatAppearance.BorderSize = 0;
             jugadores.FlatAppearance.MouseOverBackColor = Color.FromArgb(15, 43, 100);
             jugadores.FlatStyle = FlatStyle.Flat;
-            jugadores.Font = new Font("Comfortaa", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            jugadores.Font = new Font("Comfortaa", 11.2499981F, FontStyle.Bold, GraphicsUnit.Point, 0);
             jugadores.ForeColor = Color.FromArgb(190, 205, 230);
             jugadores.Location = new Point(4, 295);
             jugadores.Name = "jugadores";
@@ -156,7 +156,7 @@
             usuarios.FlatAppearance.BorderSize = 0;
             usuarios.FlatAppearance.MouseOverBackColor = Color.FromArgb(15, 43, 100);
             usuarios.FlatStyle = FlatStyle.Flat;
-            usuarios.Font = new Font("Comfortaa", 15.7499981F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            usuarios.Font = new Font("Comfortaa", 11.2499981F, FontStyle.Bold, GraphicsUnit.Point, 0);
             usuarios.ForeColor = Color.FromArgb(190, 205, 230);
             usuarios.Location = new Point(4, 208);
             usuarios.Name = "usuarios";
@@ -174,7 +174,7 @@
             inicio.FlatAppearance.BorderSize = 0;
             inicio.FlatAppearance.MouseOverBackColor = Color.FromArgb(15, 43, 100);
             inicio.FlatStyle = FlatStyle.Flat;
-            inicio.Font = new Font("Comfortaa", 15.7499981F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            inicio.Font = new Font("Comfortaa", 11.2499981F, FontStyle.Bold, GraphicsUnit.Point, 0);
             inicio.ForeColor = Color.FromArgb(190, 205, 230);
             inicio.Location = new Point(3, 132);
             inicio.Name = "inicio";
