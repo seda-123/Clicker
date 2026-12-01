@@ -57,14 +57,15 @@ namespace Clicker
             MostrarUserControl(new UcFarmerClicker());
         }
 
-        private void Historial_partidas_Click(object sender, EventArgs e)
-        {
-            MostrarUserControl(new UcHistorial());
-        }
 
         private void configuracion_Click(object sender, EventArgs e)
         {
             MostrarUserControl(new UcConfiguracion());
+        }
+
+        private void PanelLateral_Paint(object sender, PaintEventArgs e)
+        {
+
         }
     }
 }
